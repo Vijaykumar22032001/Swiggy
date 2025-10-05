@@ -1,0 +1,90 @@
+/* Temporarily remove Tailwind directives until properly configured */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border : 1px solid black;
+
+}
+.logo {
+ width : 200px;
+
+}
+.nav-items > ul {
+    font-size : 24px;
+    list-style-type: none;
+    display: flex;
+}
+.nav-items > ul > li {
+    padding : 10px;
+    margin : 10px;
+
+}
+.res-card {
+    width: 200px;
+    border: 1px solid black;
+    padding: 10px;
+}
+.res-card:hover {
+   border: 2px solid black;
+   cursor: pointer;
+}
+
+.res-logo {
+width: 190px;
+   height: 150px;
+   
+}
+.searching {
+    padding: 10px;
+}
+.filter-btn {
+    margin: 10px;
+    cursor: pointer
+}
+.shimmer-card {
+    width: 200px;
+    height: 300px;
+    background-color: #f0f0f0;
+    margin: 10px;
+    border-radius: 10px;
+}
+.shimmer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.login {
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid black;
+    width: 200px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.filter {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    margin: 10px;
+}
+
+.promoted-card-container {
+    position: relative;
+}
+
+.promoted-label {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #ff6b35;
+    color: white;
+    padding: 4px 8px;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 4px;
+    z-index: 1000;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
